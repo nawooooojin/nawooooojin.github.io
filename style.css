@@ -71,3 +71,10 @@ html:has(.image-viewer[open]) {
     .image-viewer[open]::backdrop { opacity: 0; }
   }
 }
+
+.collaboration-topics {
+  margin: 0;
+  padding-inline-start: 1.2rem;
+  color: var(--muted);
+}
+.collaboration-topics li + li { margin-top: .4rem; }
