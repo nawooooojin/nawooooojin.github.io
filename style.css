@@ -6,3 +6,68 @@
   .paper { grid-template-columns: 1fr; gap: 1rem; }
   .thumb { width: 100%; max-width: 29rem; }
 }
+
+.image-viewer {
+  width: fit-content;
+  max-width: calc(100% - 2rem);
+  max-height: calc(100% - 2rem);
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink);
+  overflow: visible;
+}
+.image-viewer::backdrop {
+  background: rgb(16 27 23 / 82%);
+}
+.image-viewer-content img {
+  width: auto;
+  height: auto;
+  max-width: min(72rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 2rem);
+  max-height: calc(100dvh - 2rem);
+  border-radius: 6px;
+}
+.image-viewer-close {
+  position: absolute;
+  inset: .5rem .5rem auto auto;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid #d4ddd7;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+html:has(.image-viewer[open]) {
+  overflow: hidden;
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root { scroll-behavior: smooth; }
+  .image-viewer {
+    opacity: 0;
+    transform: scale(.94);
+    transition: opacity 220ms ease, transform 220ms ease,
+      display 220ms allow-discrete, overlay 220ms allow-discrete;
+  }
+  .image-viewer[open] {
+    opacity: 1;
+    transform: scale(1);
+  }
+  .image-viewer::backdrop {
+    opacity: 0;
+    transition: opacity 220ms ease, display 220ms allow-discrete,
+      overlay 220ms allow-discrete;
+  }
+  .image-viewer[open]::backdrop {
+    opacity: 1;
+  }
+  @starting-style {
+    .image-viewer[open] { opacity: 0; transform: scale(.94); }
+    .image-viewer[open]::backdrop { opacity: 0; }
+  }
+}
