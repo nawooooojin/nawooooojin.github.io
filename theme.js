@@ -17,20 +17,21 @@
     return systemTheme.matches;
   }
 
-  function render(toggle) {
+  function render(label) {
     const dark = isDark();
     root.dataset.theme = dark ? "dark" : "light";
-    if (toggle) {
-      toggle.textContent = dark ? "Light mode" : "Dark mode";
+    if (label) {
+      label.textContent = dark ? "Light mode" : "Dark mode";
     }
   }
 
   render();
   document.addEventListener("DOMContentLoaded", () => {
     const toggle = document.querySelector(".theme-toggle");
-    if (!toggle) return;
+    const label = toggle?.querySelector(".theme-label");
+    if (!label) return;
 
-    render(toggle);
+    render(label);
     toggle.hidden = false;
 
     toggle.addEventListener("click", () => {
@@ -40,9 +41,9 @@
       } catch {
         // Keep the selected theme for this visit.
       }
-      render(toggle);
+      render(label);
     });
 
-    systemTheme.addEventListener("change", () => render(toggle));
+    systemTheme.addEventListener("change", () => render(label));
   });
 })();
