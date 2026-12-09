@@ -75,7 +75,28 @@ a:hover { text-decoration-thickness: 2px; }
   font-size: .85rem;
   cursor: pointer;
 }
+.theme-toggle:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .38rem;
+}
 .theme-toggle:hover { border-color: var(--accent); }
+
+.icon {
+  flex: none;
+  width: 1em;
+  height: 1em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.icon-linkedin { fill: currentColor; stroke: none; }
+.icon-sun,
+:root[data-theme="dark"] .icon-moon { display: none; }
+:root[data-theme="dark"] .icon-sun { display: block; }
 
 .layout {
   display: grid;
@@ -120,6 +141,12 @@ a:hover { text-decoration-thickness: 2px; }
   padding: 0;
   list-style: none;
   font-size: .9rem;
+}
+.profile-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: .38rem;
+  max-width: 100%;
 }
 .profile-links .email { flex-basis: 100%; overflow-wrap: anywhere; }
 
