@@ -6,8 +6,8 @@
   <title>Woojin Na | KAIST</title>
   <meta name="description" content="Woojin Na is an M.S. student at KAIST working on medical image analysis, generative models for 3D CT and MRI, and healthcare AI.">
   <link rel="canonical" href="https://nawooooojin.github.io/">
-  <script src="theme.js"></script>
-  <link rel="stylesheet" href="style.css?v=2">
+  <script src="theme.js?v=2"></script>
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -21,7 +21,16 @@
         <a href="#experience">Experience</a>
         <a href="#education">Education</a>
       </nav>
-      <button class="theme-toggle" type="button" hidden>Dark mode</button>
+      <button class="theme-toggle" type="button" hidden>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z"/>
+        </svg>
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>
+        </svg>
+        <span class="theme-label">Dark mode</span>
+      </button>
     </div>
   </header>
 
@@ -34,9 +43,31 @@
         <h1 id="name">Woojin Na <span lang="ko">나우진</span></h1>
         <p class="affiliation">M.S. Student at KAIST<br>Computer Graphics &amp; Visualization Lab</p>
         <ul class="profile-links">
-          <li><a href="https://www.linkedin.com/in/woojin-na-4284942b0/">LinkedIn</a></li>
-          <li><a href="assets/Woojin_Na_CV.pdf">CV</a></li>
-          <li class="email"><a href="mailto:jasonna33@kaist.ac.kr">jasonna33@kaist.ac.kr</a></li>
+          <li>
+            <a href="https://www.linkedin.com/in/woojin-na-4284942b0/">
+              <svg class="icon icon-linkedin" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill-rule="evenodd" d="M3.5 2h17A1.5 1.5 0 0 1 22 3.5v17a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 20.5v-17A1.5 1.5 0 0 1 3.5 2ZM6 9.5h3V19H6V9.5Zm1.5-4.55a1.65 1.65 0 1 0 0 3.3 1.65 1.65 0 0 0 0-3.3ZM11 9.5h2.9v1.3a3.35 3.35 0 0 1 2.9-1.55c2.8 0 3.2 1.85 3.2 4.05V19h-3v-5c0-1.2-.18-2.15-1.5-2.15-1.36 0-1.5 1.12-1.5 2.15v5h-3V9.5Z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/Woojin_Na_CV.pdf">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Zm0 0v6h6M8 13h8m-8 4h8"/>
+              </svg>
+              <span>CV</span>
+            </a>
+          </li>
+          <li class="email">
+            <a href="mailto:jasonna33@kaist.ac.kr">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="m4 7 8 6 8-6"/>
+              </svg>
+              <span>jasonna33@kaist.ac.kr</span>
+            </a>
+          </li>
         </ul>
       </div>
     </aside>
@@ -178,7 +209,7 @@
       </section>
 
       <section id="patents" class="section" aria-labelledby="patents-heading">
-        <h2 id="patents-heading">Patent Applications</h2>
+        <h2 id="patents-heading">Patents</h2>
         <ul class="activity-list patents">
           <li>System and method for converting document into LaTeX using multimodal artificial intelligence.<span class="meta">Korean application 10-2025-0201345 · Dec 2025</span></li>
           <li>Method and system for classifying adjustment stage of shunt valve for regulating cerebrospinal fluid flow based on X-ray image.<span class="meta">Korean application 10-2025-0165005 · Nov 2025</span></li>
