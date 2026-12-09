@@ -1,44 +1,201 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Woojin Na | KAIST</title><meta name="description" content="Woojin Na studies how to generate 3D medical images that faithfully reflect radiology reports. Research, publications, and CV at KAIST."><meta name="theme-color" content="#fbfcfa"><link rel="canonical" href="https://nawooooojin.github.io/"><link rel="stylesheet" href="style.css"></head>
-<body id="top"><a class="skip" href="#main">Skip to content</a><header><div class="wrap nav"><a class="brand" href="#top">Woojin Na</a><nav aria-label="Main navigation"><a href="#publications">Publications</a><a href="#research">Projects</a><a href="#background">Background</a></nav></div></header>
-<main class="wrap" id="main">
-<section class="intro" aria-labelledby="name"><div><h1 id="name">Woojin Na <span lang="ko">나우진</span></h1><p class="affil">M.S. student, Computer Graphics and Visualization Lab</p><p class="bio">I study how to generate 3D medical images from radiology reports. I’m especially interested in a question that matters when a report describes several findings: <em>which of them actually appear in the generated scan?</em></p><p class="advisor">I work with Prof. Jinah Park at KAIST in Daejeon, South Korea.</p><div class="links"><a class="cv" href="assets/Woojin_Na_CV.pdf">Download CV <small>PDF</small></a><a href="mailto:jasonna33@kaist.ac.kr">Email</a><a href="https://github.com/nawooooojin">GitHub</a><a href="https://www.linkedin.com/in/woojin-na-4284942b0/">LinkedIn</a></div></div><figure class="portrait"><a href="assets/woojin.jpg" data-image-preview aria-haspopup="dialog" aria-label="Enlarge portrait of Woojin Na"><img src="assets/woojin.jpg" alt="Woojin Na" width="280" height="320"></a></figure></section>
-<section id="publications" class="section"><div class="label"><span>Publications</span></div><div class="body papers">
-<article class="paper"><div><p class="venue">Under review</p><h3>General-Purpose Video VAEs as Efficient Alternatives to Medical-Specific VAEs for Report-Conditioned 3D CT Generation</h3><p class="authors"><b>Woojin Na</b>, Suhyun Ahn, Hyunjun Park, Jinah Park</p><p>We compare video and medical autoencoders for chest CT. Replacing the medical autoencoder in a report-conditioned generator reduces memory use and inference time.</p></div><a class="thumb" data-image-preview aria-haspopup="dialog" href="assets/generation.webp" aria-label="Enlarge the CT generation comparison"><img src="assets/generation.webp" alt="Chest CT slices comparing report-conditioned generators"></a></article>
-<article class="paper"><div><p class="venue">AAAI 2027 <span> / Accepted · Main Technical Track</span></p><h3>MeshCtrl: A Mesh-conditioned Control for 3D Medical Image Diffusion Models</h3><p class="authors">Suhyun Ahn*, Hyunjun Park*, Wonjung Park*, <b>Woojin Na</b>, Jinah Park<small class="equal">*Equal contribution</small></p><p>MeshCtrl uses a 3D mesh to guide the anatomy of a generated medical volume.</p></div><a class="thumb" data-image-preview aria-haspopup="dialog" href="assets/mesh.webp" aria-label="Enlarge research figure from meshctrl"><img loading="lazy" src="assets/mesh.webp" alt="Research figure from MeshCtrl"></a></article>
-<article class="paper"><div><p class="venue">ECCV Workshops 2026 <span> / BISCUIT · Oral</span></p><h3>Rethinking Synthetic Brain MRI Evaluation with Decoupled Image and Anatomical Fidelity</h3><p class="authors">Suhyun Ahn, Wonjung Park, <b>Woojin Na</b>, Jinah Park</p><p>We evaluate image realism separately from anatomical fidelity in synthetic brain MRI.</p><a class="resource" href="https://openreview.net/forum?id=qIwzNeIpEC">Paper</a></div><a class="thumb" data-image-preview aria-haspopup="dialog" href="assets/mri.webp" aria-label="Enlarge pipeline for measuring image and anatomical fidelity separately"><img loading="lazy" src="assets/mri.webp" alt="Pipeline for measuring image and anatomical fidelity separately"></a></article>
-<article class="paper"><div><p class="venue">Scientific Reports <span> / 2026</span></p><h3>End-to-end deep learning-based determination of programmable shunt valve settings from standard two-view skull radiographs</h3><p class="authors">So Mi Choi, Ji Seung Yang, <b>Woo Jin Na</b>, Beom Kyu Son, Hyung Il Koo, Tae Hoon Roh, Se-Hyuk Kim</p><p>Two standard skull X-rays are used to locate the valve and identify its setting.</p><a class="resource" href="https://doi.org/10.1038/s41598-026-62515-1">Paper</a></div><a class="thumb" data-image-preview aria-haspopup="dialog" href="assets/shunt.webp" aria-label="Enlarge shunt valve detection and classification pipeline"><img loading="lazy" src="assets/shunt.webp" alt="Shunt valve detection and classification pipeline"></a></article>
-<article class="paper"><div><p class="venue">ICTC 2025 <span> / International Conference on ICT Convergence</span></p><h3>Prompt Disambiguation for Text-to-Image Generation</h3><p class="authors"><b>Woojin Na</b>, Minjun Kang, Hyung Il Koo</p><p>Word sense disambiguation and a language model resolve ambiguous words before image generation.</p><a class="resource" href="https://d2j16w31g89z0j.cloudfront.net/site/ictc2025/abs/P01-31.pdf">Paper</a></div><a class="thumb" data-image-preview aria-haspopup="dialog" href="assets/ictc.webp" aria-label="Enlarge prompt disambiguation pipeline for text-to-image synthesis"><img loading="lazy" src="assets/ictc.webp" alt="Prompt disambiguation pipeline for text-to-image synthesis"></a></article>
-</div></section>
-<section id="research" class="section"><div class="label"><span>Selected projects</span></div><div class="body">
-<div class="project">
-  <p class="eyebrow">MICCAI 2026 · VLM3D Challenge</p>
-  <h3>3D CT and MR generation</h3>
-  <p>We generated 3D chest CT from radiology reports using a foundation VAE and representation alignment. Team CGV placed <b>first in CT Volume Generation</b> and <b>second in MR Volume Generation</b>.</p>
-  <a class="resource" href="https://github.com/nawooooojin/t2ct_cgv">Challenge code</a>
-  <a class="resource" href="https://huggingface.co/jasonna33/t2ct_cgv">Model weights</a>
-  <a class="resource" href="assets/VLM3D-certificates.pdf#page=3">Award certificates</a>
-</div>
-<div class="project">
-  <p class="eyebrow">2025 · University–industry collaboration</p>
-  <h3>HWP-to-LaTeX Converter</h3>
-  <p>As an undergraduate in Ajou University’s CVML Lab, I led a collaboration with Gripul to convert Korean math problems from Hangul Word Processor (HWP) files into LaTeX for dataset creation. I designed and implemented the pipeline, combining HWPX document parsing, equation conversion, and vision-language models for tables.</p>
-</div></div></section>
-<section id="collaborations" class="section" aria-label="Collaborative research">
-  <div class="label"><span>Collaborative research</span></div>
-  <div class="body">
-    <ul class="collaboration-topics">
-      <li>Longitudinal brain MRI prediction across ages and disease stages</li>
-      <li>Mapping subcortical shape variation associated with Alzheimer’s disease and vascular biomarkers</li>
-    </ul>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Woojin Na | KAIST</title>
+  <meta name="description" content="Woojin Na is an M.S. student at KAIST working on medical image analysis, generative models for 3D CT and MRI, and healthcare AI.">
+  <link rel="canonical" href="https://nawooooojin.github.io/">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#news">News</a>
+        <a href="#research">Projects</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+      </nav>
+      <button class="theme-toggle" type="button" hidden>Dark mode</button>
+    </div>
+  </header>
+
+  <div class="wrap layout">
+    <aside class="profile" aria-labelledby="name">
+      <a class="portrait" href="assets/woojin.jpg" data-image-preview aria-haspopup="dialog" aria-label="Enlarge portrait of Woojin Na">
+        <img src="assets/woojin.jpg" alt="Woojin Na" width="280" height="320">
+      </a>
+      <div class="profile-info">
+        <h1 id="name">Woojin Na <span lang="ko">나우진</span></h1>
+        <p class="affiliation">M.S. Student at KAIST<br>Computer Graphics &amp; Visualization Lab</p>
+        <ul class="profile-links">
+          <li><a href="https://www.linkedin.com/in/woojin-na-4284942b0/">LinkedIn</a></li>
+          <li><a href="assets/Woojin_Na_CV.pdf">CV</a></li>
+          <li class="email"><a href="mailto:jasonna33@kaist.ac.kr">jasonna33@kaist.ac.kr</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main id="main">
+      <section id="about" class="section" aria-labelledby="about-heading">
+        <h2 id="about-heading">About Me</h2>
+        <p>My research focuses on <strong>Medical Image Analysis</strong> and <strong>Generative Models for Medical Imaging</strong>, particularly 3D CT and MRI. I am also interested in <strong>Healthcare AI</strong>.</p>
+        <p>Previously, I was a research intern at the CVML Lab at Ajou University and an intern at FuriosaAI.</p>
+      </section>
+
+      <section id="news" class="section" aria-labelledby="news-heading">
+        <h2 id="news-heading">News</h2>
+        <ul class="news-list">
+          <li><time datetime="2026-12">Dec 2026</time><span><a href="#meshctrl">MeshCtrl</a> was accepted to the AAAI 2027 Main Technical Track.</span></li>
+          <li><time datetime="2026-10">Oct 2026</time><span>Team CGV placed 1st in CT Volume Generation and 2nd in MR Volume Generation at the <a href="#vlm3d">MICCAI VLM3D Challenge</a>.</span></li>
+        </ul>
+      </section>
+
+      <section id="research" class="section" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Projects</h2>
+        <article class="entry">
+          <h3>HWP-to-LaTeX Converter</h3>
+          <p class="meta">Ajou University CVML Lab × Gripul · 2025</p>
+          <p>I led a university–industry collaboration to convert Korean math problems from Hangul Word Processor files into LaTeX. The pipeline parses HWPX documents, converts equations, and uses a vision-language model to handle tables.</p>
+        </article>
+
+        <article id="vlm3d" class="entry">
+          <h3>VLM3D Challenge</h3>
+          <p class="meta">MICCAI 2026 · Team CGV</p>
+          <p>I led our CT and MR volume generation tracks, placing <strong>1st in CT Volume Generation</strong> and <strong>2nd in MR Volume Generation</strong>. Our team also placed <strong>3rd in CT Abnormality Classification</strong> and <strong>3rd in CT Report Generation</strong>.</p>
+          <div class="resources">
+            <a href="https://github.com/nawooooojin/t2ct_cgv">Code</a>
+            <a href="https://huggingface.co/jasonna33/t2ct_cgv">Model weights</a>
+            <a href="assets/VLM3D-certificates.pdf#page=3">Award certificates</a>
+          </div>
+        </article>
+      </section>
+
+      <section id="publications" class="section" aria-labelledby="publications-heading">
+        <h2 id="publications-heading">Publications</h2>
+        <article class="paper">
+          <div>
+            <p class="venue">Under review</p>
+            <h3>General-Purpose Video VAEs as Efficient Alternatives to Medical-Specific VAEs for Report-Conditioned 3D CT Generation</h3>
+            <p class="authors"><b>Woojin Na</b>, Suhyun Ahn, Hyunjun Park, Jinah Park</p>
+            <p>We compare video and medical autoencoders for chest CT. Replacing the medical autoencoder in a report-conditioned generator reduces memory use and inference time.</p>
+          </div>
+          <a class="thumb" data-image-preview aria-haspopup="dialog" href="assets/generation.webp" aria-label="Enlarge the CT generation comparison">
+            <img src="assets/generation.webp" alt="Chest CT slices comparing report-conditioned generators">
+          </a>
+        </article>
+        <article id="meshctrl" class="paper">
+          <div>
+            <p class="venue">AAAI 2027 <span> / Accepted · Main Technical Track</span></p>
+            <h3>MeshCtrl: A Mesh-conditioned Control for 3D Medical Image Diffusion Models</h3>
+            <p class="authors">Suhyun Ahn*, Hyunjun Park*, Wonjung Park*, <b>Woojin Na</b>, Jinah Park<small class="equal">*Equal contribution</small></p>
+            <p>MeshCtrl uses a 3D mesh to guide the anatomy of a generated medical volume.</p>
+          </div>
+          <a class="thumb" data-image-preview aria-haspopup="dialog" href="assets/mesh.webp" aria-label="Enlarge research figure from meshctrl">
+            <img loading="lazy" src="assets/mesh.webp" alt="Research figure from MeshCtrl">
+          </a>
+        </article>
+        <article class="paper">
+          <div>
+            <p class="venue">ECCV Workshops 2026 <span> / BISCUIT · Oral</span></p>
+            <h3>Rethinking Synthetic Brain MRI Evaluation with Decoupled Image and Anatomical Fidelity</h3>
+            <p class="authors">Suhyun Ahn, Wonjung Park, <b>Woojin Na</b>, Jinah Park</p>
+            <p>We evaluate image realism separately from anatomical fidelity in synthetic brain MRI.</p>
+            <a class="resource" href="https://openreview.net/forum?id=qIwzNeIpEC">Paper</a>
+          </div>
+          <a class="thumb" data-image-preview aria-haspopup="dialog" href="assets/mri.webp" aria-label="Enlarge pipeline for measuring image and anatomical fidelity separately">
+            <img loading="lazy" src="assets/mri.webp" alt="Pipeline for measuring image and anatomical fidelity separately">
+          </a>
+        </article>
+        <article class="paper">
+          <div>
+            <p class="venue">Scientific Reports <span> / 2026</span></p>
+            <h3>End-to-end deep learning-based determination of programmable shunt valve settings from standard two-view skull radiographs</h3>
+            <p class="authors">So Mi Choi, Ji Seung Yang, <b>Woo Jin Na</b>, Beom Kyu Son, Hyung Il Koo, Tae Hoon Roh, Se-Hyuk Kim</p>
+            <p>Two standard skull X-rays are used to locate the valve and identify its setting.</p>
+            <a class="resource" href="https://doi.org/10.1038/s41598-026-62515-1">Paper</a>
+          </div>
+          <a class="thumb" data-image-preview aria-haspopup="dialog" href="assets/shunt.webp" aria-label="Enlarge shunt valve detection and classification pipeline">
+            <img loading="lazy" src="assets/shunt.webp" alt="Shunt valve detection and classification pipeline">
+          </a>
+        </article>
+        <article class="paper">
+          <div>
+            <p class="venue">ICTC 2025 <span> / International Conference on ICT Convergence</span></p>
+            <h3>Prompt Disambiguation for Text-to-Image Generation</h3>
+            <p class="authors"><b>Woojin Na</b>, Minjun Kang, Hyung Il Koo</p>
+            <p>Word sense disambiguation and a language model resolve ambiguous words before image generation.</p>
+            <a class="resource" href="https://d2j16w31g89z0j.cloudfront.net/site/ictc2025/abs/P01-31.pdf">Paper</a>
+          </div>
+          <a class="thumb" data-image-preview aria-haspopup="dialog" href="assets/ictc.webp" aria-label="Enlarge prompt disambiguation pipeline for text-to-image synthesis">
+            <img loading="lazy" src="assets/ictc.webp" alt="Prompt disambiguation pipeline for text-to-image synthesis">
+          </a>
+        </article>
+        <details class="collaborations">
+          <summary>Ongoing collaborations</summary>
+          <ul>
+            <li>Longitudinal brain MRI prediction across ages and disease stages</li>
+            <li>Mapping subcortical shape variation associated with Alzheimer’s disease and vascular biomarkers</li>
+          </ul>
+        </details>
+      </section>
+
+      <section id="experience" class="section" aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Work Experience</h2>
+        <article class="entry">
+          <h3>FuriosaAI</h3>
+          <p class="meta">Research Intern · Jan–Feb 2025</p>
+          <p>Implemented and evaluated a two-stage word sense disambiguation pipeline using weakly labeled training data.</p>
+        </article>
+      </section>
+
+      <section id="education" class="section" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <article class="entry">
+          <h3>KAIST</h3>
+          <p class="meta">M.S. in Computing · 2026–present</p>
+          <p>CGV Lab, advised by Prof. Jinah Park.</p>
+        </article>
+        <article class="entry">
+          <h3>Ajou University</h3>
+          <p class="meta">B.S. in Electrical and Computer Engineering · 2020–2026</p>
+          <p>Research intern, CVML Lab (2024–2025), advised by Prof. Hyung Il Koo.</p>
+        </article>
+      </section>
+
+      <section id="teaching" class="section" aria-labelledby="teaching-heading">
+        <h2 id="teaching-heading">Teaching &amp; Service</h2>
+        <ul class="activity-list">
+          <li><strong>Guest Lecturer</strong> · Advanced Mobile Computing, Ajou University · Nov 2025. <a href="https://github.com/nawooooojin/openai-api-tutorial-kr">Lecture materials</a></li>
+          <li><strong>Teaching Assistant</strong> · Discrete Mathematics, KAIST · Spring and Fall 2026.</li>
+          <li><strong>President</strong> · ATOM, Ajou University · Feb 2024–Jan 2025.</li>
+        </ul>
+      </section>
+
+      <section id="patents" class="section" aria-labelledby="patents-heading">
+        <h2 id="patents-heading">Patent Applications</h2>
+        <ul class="activity-list patents">
+          <li>System and method for converting document into LaTeX using multimodal artificial intelligence.<span class="meta">Korean application 10-2025-0201345 · Dec 2025</span></li>
+          <li>Method and system for classifying adjustment stage of shunt valve for regulating cerebrospinal fluid flow based on X-ray image.<span class="meta">Korean application 10-2025-0165005 · Nov 2025</span></li>
+        </ul>
+      </section>
+    </main>
   </div>
-</section>
-<section id="background" class="section"><div class="label"><span>Background</span></div><div class="body"><h2>Education &amp; experience</h2><dl class="timeline"><div><dt>2026–present</dt><dd><b>KAIST</b> · M.S. in Computing<br><span>CGV Lab, advised by Prof. Jinah Park.</span></dd></div><div><dt>2020–2026</dt><dd><b>Ajou University</b> · B.S. in Electrical and Computer Engineering<br><span>Research intern, CVML Lab (2024–2025), advised by Prof. Hyung Il Koo.</span></dd></div><div><dt>Jan–Feb 2025</dt><dd><b>FuriosaAI</b> · Research internship<br><span>Word sense disambiguation with weak supervision.</span></dd></div></dl>
-<details><summary>Patent applications</summary><ul><li>System and method for converting document into LaTeX using multimodal artificial intelligence. <span>Korean application 10-2025-0201345 · December 2025.</span></li><li>Method and system for classifying adjustment stage of shunt valve for regulating cerebrospinal fluid flow based on X-ray image. <span>Korean application 10-2025-0165005 · November 2025.</span></li></ul></details><details><summary>Teaching &amp; leadership</summary><ul><li>Teaching assistant, Discrete Mathematics · KAIST, Spring and Fall 2026.</li><li>Guest lecturer, Advanced Mobile Computing · Ajou University, November 2025. <a href="https://github.com/nawooooojin/openai-api-tutorial-kr">GitHub</a></li><li>President, ATOM · Ajou University, February 2024–January 2025.</li></ul></details></div></section>
-</main><footer><div class="wrap"><span>Woojin Na · Daejeon, Korea</span><a href="#top">Back to top</a></div></footer>
-<dialog id="image-viewer" class="image-viewer" aria-label="Image preview">
-  <div class="image-viewer-content"></div>
-  <button class="image-viewer-close" type="button" aria-label="Close image preview" autofocus>×</button>
-</dialog>
-<script src="image-viewer.js" defer></script>
-</body></html>
+
+  <footer class="wrap footer">
+    <span>Woojin Na</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <dialog id="image-viewer" class="image-viewer" aria-label="Image preview">
+    <div class="image-viewer-content"></div>
+    <button class="image-viewer-close" type="button" aria-label="Close image preview" autofocus>×</button>
+  </dialog>
+  <script src="image-viewer.js" defer></script>
+</body>
+</html>
