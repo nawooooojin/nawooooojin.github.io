@@ -116,12 +116,6 @@ a:hover { text-decoration-thickness: 2px; }
   overflow: hidden;
 }
 .portrait img { width: 100%; height: auto; }
-.portrait img.conference-portrait {
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  object-position: center bottom;
-  filter: brightness(1.02) saturate(.97);
-}
 .profile h1 {
   font-size: clamp(1.65rem, 3vw, 2rem);
   font-weight: 650;
