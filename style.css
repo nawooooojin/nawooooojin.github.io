@@ -190,6 +190,8 @@ main { min-width: 0; }
 }
 .paper:first-of-type { padding-top: 0; }
 .paper + .paper { border-top: 1px solid var(--line); }
+.manuscript { padding-block: 1.05rem; }
+.manuscript + .manuscript { margin-top: 0; border-top: 1px solid var(--line); }
 .venue {
   margin-bottom: .25rem;
   color: var(--accent);

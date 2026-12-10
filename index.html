@@ -7,7 +7,7 @@
   <meta name="description" content="Woojin Na is an M.S. student at KAIST with research interests in multimodal AI and AI for healthcare.">
   <link rel="canonical" href="https://nawooooojin.github.io/">
   <script src="theme.js?v=2"></script>
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -106,21 +106,31 @@
 
       <section id="research" class="section" aria-labelledby="projects-heading">
         <h2 id="projects-heading">Projects</h2>
-        <article class="entry">
-          <h3>HWP-to-LaTeX Converter</h3>
-          <p class="meta">Ajou University CVML Lab × Gripul · 2025</p>
-          <p>I led a university–industry collaboration to convert Korean math problems from Hangul Word Processor files into LaTeX. The pipeline parses HWPX documents, converts equations, and uses a vision-language model to handle tables.</p>
+        <article id="hwp-to-latex" class="entry paper">
+          <div>
+            <h3>HWP-to-LaTeX Converter</h3>
+            <p class="meta">Ajou University CVML Lab × Gripul · 2025</p>
+            <p>I led a university–industry collaboration to convert Korean math problems from Hangul Word Processor files into LaTeX. The pipeline parses HWPX documents, converts equations, and uses a vision-language model to handle tables.</p>
+          </div>
+          <a class="thumb" data-image-preview aria-haspopup="dialog" href="assets/hwp-to-latex-pipeline.png" aria-label="Enlarge HWP-to-LaTeX conversion pipeline">
+            <img loading="lazy" src="assets/hwp-to-latex-pipeline.png" alt="HWP-to-LaTeX pipeline showing document parsing, equation conversion, object cropping, table conversion, and translation" width="2882" height="1278">
+          </a>
         </article>
 
-        <article id="vlm3d" class="entry">
-          <h3>VLM3D Challenge</h3>
-          <p class="meta">MICCAI 2026 · Team CGV</p>
-          <p>I led our CT and MR volume generation tracks, placing <strong>1st in CT Volume Generation</strong> and <strong>2nd in MR Volume Generation</strong>. Our team also placed <strong>3rd in CT Abnormality Classification</strong> and <strong>3rd in CT Report Generation</strong>.</p>
-          <div class="resources">
-            <a href="https://github.com/nawooooojin/t2ct_cgv">Code</a>
-            <a href="https://huggingface.co/jasonna33/t2ct_cgv">Model weights</a>
-            <a href="assets/VLM3D-certificates.pdf#page=3">Award certificates</a>
+        <article id="vlm3d" class="entry paper">
+          <div>
+            <h3>VLM3D Challenge</h3>
+            <p class="meta">MICCAI 2026 · Team CGV</p>
+            <p>I led our CT and MR volume generation tracks, placing <strong>1st in CT Volume Generation</strong> and <strong>2nd in MR Volume Generation</strong>. Our team also placed <strong>3rd in CT Abnormality Classification</strong> and <strong>3rd in CT Report Generation</strong>.</p>
+            <div class="resources">
+              <a href="https://github.com/nawooooojin/t2ct_cgv">Code</a>
+              <a href="https://huggingface.co/jasonna33/t2ct_cgv">Model weights</a>
+              <a href="assets/VLM3D-certificates.pdf#page=3">Award certificates</a>
+            </div>
           </div>
+          <a class="thumb" data-image-preview aria-haspopup="dialog" href="assets/vlm3d-ct-generation.png" aria-label="Enlarge VLM3D CT generation pipeline">
+            <img loading="lazy" src="assets/vlm3d-ct-generation.png" alt="Report-conditioned CT generation pipeline with local and global text conditioning and a frozen teacher" width="753" height="373">
+          </a>
         </article>
       </section>
 
@@ -169,38 +179,43 @@
             <p>Word sense disambiguation and a language model resolve ambiguous words before image generation.</p>
             <a class="resource" href="https://d2j16w31g89z0j.cloudfront.net/site/ictc2025/abs/P01-31.pdf">Paper</a>
           </div>
-          <a class="thumb" data-image-preview aria-haspopup="dialog" href="assets/ictc.webp" aria-label="Enlarge prompt disambiguation pipeline for text-to-image synthesis">
-            <img loading="lazy" src="assets/ictc.webp" alt="Prompt disambiguation pipeline for text-to-image synthesis">
+          <a class="thumb" data-image-preview aria-haspopup="dialog" href="assets/ictc-full-pipeline.png" aria-label="Enlarge full prompt disambiguation pipeline and WSD module">
+            <img loading="lazy" src="assets/ictc-full-pipeline.png" alt="Full prompt disambiguation pipeline alongside details of the ambiguity detection and disambiguation module" width="2698" height="896">
           </a>
         </article>
       </section>
 
       <section id="under-review" class="section" aria-labelledby="under-review-heading">
         <h2 id="under-review-heading">Under Review</h2>
-        <article class="paper">
+        <article class="paper manuscript">
           <div>
             <h3>General-Purpose Video VAEs as Efficient Alternatives to Medical-Specific VAEs for Report-Conditioned 3D CT Generation</h3>
             <p class="authors"><b>Woojin Na</b>, Suhyun Ahn, Hyunjun Park, Jinah Park</p>
-            <p>We compare video and medical autoencoders for chest CT. Replacing the medical autoencoder in a report-conditioned generator reduces memory use and inference time.</p>
+            <p>We compare general-purpose video VAEs with medical-specific VAEs for report-conditioned 3D CT generation. General-purpose video VAEs achieve comparable performance while reducing memory usage and training and inference time.</p>
           </div>
           <a class="thumb" data-image-preview aria-haspopup="dialog" href="assets/generation.webp" aria-label="Enlarge the CT generation comparison">
             <img src="assets/generation.webp" alt="Chest CT slices comparing report-conditioned generators">
           </a>
         </article>
-        <article class="entry">
+        <article class="entry manuscript">
           <h3>Longitudinal brain MRI prediction across ages and disease stages</h3>
         </article>
-        <article class="entry">
+        <article class="entry manuscript">
           <h3>Mapping subcortical shape variation associated with Alzheimer’s disease and vascular biomarkers</h3>
         </article>
       </section>
 
       <section id="experience" class="section" aria-labelledby="experience-heading">
         <h2 id="experience-heading">Work Experience</h2>
-        <article class="entry">
-          <h3>FuriosaAI</h3>
-          <p class="meta">Intern · Jan–Feb 2025</p>
-          <p>Developed a two-stage training pipeline for WSD using weakly labeled data.</p>
+        <article id="furiosaai" class="entry paper">
+          <div>
+            <h3>FuriosaAI</h3>
+            <p class="meta">Intern · Jan–Feb 2025</p>
+            <p>Developed a two-stage training pipeline for WSD using weakly labeled data.</p>
+          </div>
+          <a class="thumb" data-image-preview aria-haspopup="dialog" href="assets/furiosaai-training-pipeline.png" aria-label="Enlarge FuriosaAI training pipeline">
+            <img loading="lazy" src="assets/furiosaai-training-pipeline.png" alt="Two-stage WSD training pipeline with pseudo-labeling and stochastic weight averaging" width="1476" height="1516">
+          </a>
         </article>
       </section>
 
@@ -220,8 +235,17 @@
 
       <section id="teaching" class="section" aria-labelledby="teaching-heading">
         <h2 id="teaching-heading">Teaching &amp; Service</h2>
+        <article id="llm-guest-lecture" class="entry paper">
+          <div>
+            <h3>Guest Lecturer</h3>
+            <p class="meta">Advanced Mobile Computing, Ajou University · Nov 2025</p>
+            <a class="resource" href="https://github.com/nawooooojin/openai-api-tutorial-kr">Lecture materials</a>
+          </div>
+          <a class="thumb" data-image-preview aria-haspopup="dialog" href="assets/llm-course-plan.png" aria-label="Enlarge LLM practical course plan">
+            <img loading="lazy" src="assets/llm-course-plan.png" alt="Three-week LLM practical course plan covering API basics, generative models, and a mini project" width="1800" height="1015">
+          </a>
+        </article>
         <ul class="activity-list">
-          <li><strong>Guest Lecturer</strong> · Advanced Mobile Computing, Ajou University · Nov 2025. <a href="https://github.com/nawooooojin/openai-api-tutorial-kr">Lecture materials</a></li>
           <li><strong>Teaching Assistant</strong> · Discrete Mathematics, KAIST · Spring and Fall 2026.</li>
           <li><strong>President</strong> · ATOM, Ajou University · Feb 2024–Jan 2025.</li>
         </ul>
