@@ -322,3 +322,30 @@ html:has(.image-viewer[open]) {
     .image-viewer[open]::backdrop { opacity: 0; }
   }
 }
+
+.education-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: "title period" "degree period" "honors period" "research period";
+  column-gap: 1.5rem;
+  align-items: start;
+}
+.education-entry h3 { grid-area: title; }
+.education-entry .education-degree { grid-area: degree; margin-top: .18rem; }
+.education-entry .education-honors {
+  grid-area: honors;
+  margin-top: .12rem;
+  color: var(--muted);
+  font-size: .86rem;
+}
+.education-entry .education-research { grid-area: research; margin-top: .55rem; font-size: .92rem; }
+.education-period { grid-area: period; text-align: right; color: var(--muted); font-size: .85rem; line-height: 1.7; }
+.education-period p + p { margin-top: .12rem; }
+@media (max-width: 60rem) and (min-width: 48.01rem), (max-width: 34rem) {
+  .education-entry {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "title" "period" "degree" "honors" "research";
+  }
+  .education-period { margin-top: .12rem; text-align: left; display: flex; flex-wrap: wrap; gap: .2rem 1rem; }
+  .education-period p + p { margin-top: 0; }
+}
