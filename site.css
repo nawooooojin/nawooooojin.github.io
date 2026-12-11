@@ -212,6 +212,7 @@ main { min-width: 0; }
   background: #fff;
 }
 .thumb img { width: 100%; height: auto; }
+#furiosaai .thumb { width: min(100%, 10rem); justify-self: end; }
 .collaborations { color: var(--muted); font-size: .91rem; }
 .collaborations summary { width: fit-content; cursor: pointer; color: var(--accent); }
 .collaborations ul, .activity-list { padding-inline-start: 1.2rem; }
