@@ -326,25 +326,26 @@ html:has(.image-viewer[open]) {
 .education-entry {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
-  grid-template-areas: "title period" "degree period" "honors period" "research period";
+  grid-template-areas: "title period" "institution period" "honors period" "research period";
   column-gap: 1.5rem;
   align-items: start;
 }
+.education-entry + .education-entry { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--line); }
 .education-entry h3 { grid-area: title; }
-.education-entry .education-degree { grid-area: degree; margin-top: .18rem; }
+.education-entry .education-institution { grid-area: institution; margin-top: .18rem; font-size: .95rem; }
 .education-entry .education-honors {
   grid-area: honors;
-  margin-top: .12rem;
+  margin-top: .18rem;
   color: var(--muted);
   font-size: .86rem;
 }
-.education-entry .education-research { grid-area: research; margin-top: .55rem; font-size: .92rem; }
+.education-entry .education-research { grid-area: research; margin-top: .18rem; color: var(--muted); font-size: .86rem; }
 .education-period { grid-area: period; text-align: right; color: var(--muted); font-size: .85rem; line-height: 1.7; }
 .education-period p + p { margin-top: .12rem; }
 @media (max-width: 60rem) and (min-width: 48.01rem), (max-width: 34rem) {
   .education-entry {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "title" "period" "degree" "honors" "research";
+    grid-template-areas: "title" "period" "institution" "honors" "research";
   }
   .education-period { margin-top: .12rem; text-align: left; display: flex; flex-wrap: wrap; gap: .2rem 1rem; }
   .education-period p + p { margin-top: 0; }
