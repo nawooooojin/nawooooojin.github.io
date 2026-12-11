@@ -5,6 +5,8 @@
   --ink: #202723;
   --muted: #535d56;
   --line: #dce1da;
+  --section-line: #b7c2b8;
+  --content-line: #e8ece6;
   --accent: #17684f;
   --focus: #ae5b1b;
   font: 100%/1.6 Arial, Helvetica, sans-serif;
@@ -20,6 +22,8 @@
   --ink: #e8ede9;
   --muted: #aebcb3;
   --line: #38443d;
+  --section-line: #657367;
+  --content-line: #2c3630;
   --accent: #91d0b4;
   --focus: #ffb474;
 }
@@ -153,7 +157,7 @@ a:hover { text-decoration-thickness: 2px; }
 main { min-width: 0; }
 .section { padding-block: 1.8rem; }
 .section:first-child { padding-top: 0; }
-.section + .section { border-top: 1px solid var(--line); }
+.section + .section { border-top: 2px solid var(--section-line); }
 .section h2 {
   margin-bottom: .85rem;
   font-size: 1.55rem;
@@ -190,9 +194,9 @@ main { min-width: 0; }
   padding-block: 1.05rem;
 }
 .paper:first-of-type { padding-top: 0; }
-.paper + .paper { border-top: 1px solid var(--line); }
+.paper + .paper { border-top: 1px solid var(--content-line); }
 .manuscript { padding-block: 1.05rem; }
-.manuscript + .manuscript { margin-top: 0; border-top: 1px solid var(--line); }
+.manuscript + .manuscript { margin-top: 0; border-top: 1px solid var(--content-line); }
 .venue {
   margin-bottom: .25rem;
   color: var(--accent);
@@ -331,7 +335,7 @@ html:has(.image-viewer[open]) {
   column-gap: 1.5rem;
   align-items: start;
 }
-.education-entry + .education-entry { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.education-entry + .education-entry { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--content-line); }
 .education-entry h3 { grid-area: title; }
 .education-entry .education-institution { grid-area: institution; margin-top: .18rem; font-size: .95rem; }
 .education-entry .education-honors {
